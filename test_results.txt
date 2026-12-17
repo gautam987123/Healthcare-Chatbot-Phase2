@@ -1,0 +1,53 @@
+
+========== 10 QUERY TESTS ==========
+
+Query 1 : ('symptom_group', 'patient1', 'flu_like')
+Backward chaining: YES
+Forward chaining: YES
+Agreement: PASS
+-----------------------------------
+Query 2 : ('symptom_group', 'patient1', 'cold_like')
+Backward chaining: NO
+Forward chaining: NO
+Agreement: PASS
+-----------------------------------
+Query 3 : ('symptom_group', 'patient3', 'cold_like')
+Backward chaining: YES
+Forward chaining: YES
+Agreement: PASS
+-----------------------------------
+Query 4 : ('symptom_group', 'patient1', 'possible_allergy')
+Backward chaining: NO
+Forward chaining: NO
+Agreement: PASS
+-----------------------------------
+Query 5 : ('symptom_group', 'patient3', 'possible_allergy')
+Backward chaining: YES
+Forward chaining: YES
+Agreement: PASS
+-----------------------------------
+Query 6 : ('symptom_group', 'patient2', 'possible_fatigue')
+Backward chaining: YES
+Forward chaining: YES
+Agreement: PASS
+-----------------------------------
+Query 7 : ('needs_urgent_attention', 'patient2')
+Backward chaining: NO
+Forward chaining: NO
+Agreement: PASS
+-----------------------------------
+Query 8 : ('needs_urgent_attention', 'patient4')
+Backward chaining: YES
+Forward chaining: YES
+Agreement: PASS
+-----------------------------------
+Query 9 : ('has_multiple_symptoms', 'patient1')
+Backward chaining: YES
+Forward chaining: YES
+Agreement: PASS
+-----------------------------------
+Query 10 : ('symptom_group', 'patient3', 'flu_like')
+Backward chaining: NO
+Forward chaining: NO
+Agreement: PASS
+-----------------------------------
