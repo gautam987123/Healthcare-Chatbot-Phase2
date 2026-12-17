@@ -121,3 +121,7 @@ Anyone experiencing chest pain or breathing difficulty should seek emergency med
 AI tools were used for conceptual explanations, debugging assistance and documentation support.
 
 The submitted implementation must be reviewed, understood and validated by the student.
+## Team Members
+
+- Gautam A — 1RF24IS035
+- Aditi A Kushtagi — 1RF24IS008
